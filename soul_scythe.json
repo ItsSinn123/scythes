@@ -1,0 +1,26 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "minecraft:item/netherite_hoe"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "custom_model_data": 1006
+      },
+      "model": "scythes:item/infernal_scythe"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1007
+      },
+      "model": "scythes:item/void_scythe"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 1008
+      },
+      "model": "scythes:item/soul_scythe"
+    }
+  ]
+}
